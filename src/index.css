@@ -1,0 +1,38 @@
+@import url('/fonts/gilroy/Gilroy.css');
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'TT Norms Pro';
+  src: url('/fonts/tt-norms-pro/TTNormsPro-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-wyze-purple: #4E2FD2;
+  --color-wyze-blue: #EDF4FF;
+  --color-wyze-border: #CED6DE;
+  --color-wyze-ink: #0B0D10;
+  --color-wyze-muted: #6F7882;
+  --color-wyze-soft: #A8B2BD;
+  --color-wyze-green: #0AA288;
+}
+
+:root {
+  font-family: 'Gilroy', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #FFFFFF;
+  color: #0B0D10;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  outline-color: #4E2FD2;
+}
